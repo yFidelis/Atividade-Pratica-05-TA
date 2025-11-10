@@ -12,5 +12,8 @@ Simular um sistema de observabilidade que monitora métricas de servidores em te
 
 ## 📦 Rodando
 cd monitor
+
 npm install
+
 npm start
+
